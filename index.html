@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Global U23 Football Scouting Hub</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <h1>Global U23 Football Scouting Hub</h1>
+      <p>
+        Track and rank the world's best football players aged 23 and under by weekly
+        and monthly performance.
+      </p>
+    </header>
+
+    <main>
+      <section class="panel grid">
+        <div>
+          <h2>1) League Discovery</h2>
+          <p>
+            Pulls a global football league directory from TheSportsDB so your scouting
+            workflow stays connected to active competitions worldwide.
+          </p>
+          <div class="actions">
+            <button id="load-leagues-btn">Load Football Leagues</button>
+            <span id="league-status" class="status idle">Not loaded</span>
+          </div>
+          <p id="league-summary" class="muted"></p>
+          <div id="league-list" class="league-list"></div>
+        </div>
+
+        <div>
+          <h2>2) Player Data Collection</h2>
+          <p>
+            In production, connect this to paid scouting feeds/APIs. For now you can
+            use seed data or plug in your own endpoint that returns player JSON.
+          </p>
+          <label for="source-mode">Data source</label>
+          <select id="source-mode">
+            <option value="seed">Built-in global U23 seed dataset</option>
+            <option value="endpoint">Custom endpoint URL</option>
+          </select>
+
+          <label for="endpoint-url">Endpoint URL (must return JSON array)</label>
+          <input
+            id="endpoint-url"
+            type="url"
+            placeholder="https://your-api.com/u23-players"
+            disabled
+          />
+
+          <div class="actions">
+            <button id="load-players-btn">Collect U23 Data</button>
+            <span id="player-status" class="status idle">No data loaded</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>3) Rankings (Weekly & Monthly)</h2>
+        <div class="filters">
+          <label for="ranking-window">Window</label>
+          <select id="ranking-window">
+            <option value="weekly">Weekly</option>
+            <option value="monthly">Monthly</option>
+          </select>
+
+          <label for="position-filter">Position</label>
+          <select id="position-filter">
+            <option value="all">All positions</option>
+          </select>
+
+          <label for="league-filter">League</label>
+          <select id="league-filter">
+            <option value="all">All leagues</option>
+          </select>
+
+          <label for="search-box">Search</label>
+          <input id="search-box" type="search" placeholder="Player, club, country" />
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Player</th>
+                <th>Age</th>
+                <th>Position</th>
+                <th>Club</th>
+                <th>League</th>
+                <th>Country</th>
+                <th>Score</th>
+                <th>Goals</th>
+                <th>Assists</th>
+                <th>xG</th>
+                <th>xA</th>
+                <th>Progressive Carries</th>
+                <th>Duels Won %</th>
+              </tr>
+            </thead>
+            <tbody id="ranking-body">
+              <tr>
+                <td colspan="14" class="muted center">Load player data to begin scouting.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>4) Scouting Detail</h2>
+        <p class="muted">Click a ranked row to inspect strengths, weaknesses, and profile details.</p>
+        <article id="player-detail" class="detail-card">
+          <p class="muted">No player selected.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <small>
+        Note: complete "all leagues + all players" coverage requires licensed data providers.
+        This application provides a working global scouting framework with live league discovery
+        and replaceable data connectors.
+      </small>
+    </footer>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>

@@ -1,0 +1,154 @@
+[
+  {
+    "name": "Jude Bellingham",
+    "age": 22,
+    "position": "CM",
+    "club": "Real Madrid",
+    "league": "La Liga",
+    "country": "England",
+    "strengths": ["Late box entries", "Progressive passing", "Press resistance"],
+    "weaknesses": ["Occasional defensive overcommitment"],
+    "stats": {
+      "goals": 4,
+      "assists": 3,
+      "xG": 3.7,
+      "xA": 2.2,
+      "progressiveCarries": 49,
+      "duelsWonPct": 56,
+      "minutes": 860
+    }
+  },
+  {
+    "name": "Lamine Yamal",
+    "age": 18,
+    "position": "RW",
+    "club": "Barcelona",
+    "league": "La Liga",
+    "country": "Spain",
+    "strengths": ["1v1 dribbling", "Chance creation", "Final-third passing"],
+    "weaknesses": ["Physical duels vs powerful fullbacks"],
+    "stats": {
+      "goals": 5,
+      "assists": 6,
+      "xG": 4.1,
+      "xA": 5.4,
+      "progressiveCarries": 78,
+      "duelsWonPct": 48,
+      "minutes": 910
+    }
+  },
+  {
+    "name": "Florian Wirtz",
+    "age": 22,
+    "position": "AM",
+    "club": "Bayer Leverkusen",
+    "league": "Bundesliga",
+    "country": "Germany",
+    "strengths": ["Creative passing", "Close control", "Half-space movement"],
+    "weaknesses": ["Aerial impact"],
+    "stats": {
+      "goals": 6,
+      "assists": 7,
+      "xG": 5.2,
+      "xA": 6.1,
+      "progressiveCarries": 64,
+      "duelsWonPct": 51,
+      "minutes": 980
+    }
+  },
+  {
+    "name": "João Neves",
+    "age": 21,
+    "position": "DM",
+    "club": "Paris Saint-Germain",
+    "league": "Ligue 1",
+    "country": "Portugal",
+    "strengths": ["Ball recovery", "Vertical passing", "Stamina"],
+    "weaknesses": ["Long-range finishing"],
+    "stats": {
+      "goals": 1,
+      "assists": 2,
+      "xG": 1.2,
+      "xA": 2.6,
+      "progressiveCarries": 42,
+      "duelsWonPct": 59,
+      "minutes": 930
+    }
+  },
+  {
+    "name": "Kobbie Mainoo",
+    "age": 21,
+    "position": "CM",
+    "club": "Manchester United",
+    "league": "Premier League",
+    "country": "England",
+    "strengths": ["First touch under pressure", "Ball retention", "Transitions"],
+    "weaknesses": ["Aerial duels"],
+    "stats": {
+      "goals": 2,
+      "assists": 1,
+      "xG": 1.8,
+      "xA": 1.4,
+      "progressiveCarries": 38,
+      "duelsWonPct": 53,
+      "minutes": 840
+    }
+  },
+  {
+    "name": "Endrick",
+    "age": 19,
+    "position": "ST",
+    "club": "Real Madrid",
+    "league": "La Liga",
+    "country": "Brazil",
+    "strengths": ["Explosive acceleration", "Shooting power", "Attacking space"],
+    "weaknesses": ["Back-to-goal hold-up play"],
+    "stats": {
+      "goals": 7,
+      "assists": 1,
+      "xG": 6.0,
+      "xA": 1.2,
+      "progressiveCarries": 27,
+      "duelsWonPct": 47,
+      "minutes": 760
+    }
+  },
+  {
+    "name": "Alejandro Garnacho",
+    "age": 21,
+    "position": "LW",
+    "club": "Manchester United",
+    "league": "Premier League",
+    "country": "Argentina",
+    "strengths": ["Direct dribbling", "High-intensity runs", "Counter-attacks"],
+    "weaknesses": ["Decision-making consistency"],
+    "stats": {
+      "goals": 5,
+      "assists": 4,
+      "xG": 4.4,
+      "xA": 3.0,
+      "progressiveCarries": 69,
+      "duelsWonPct": 46,
+      "minutes": 990
+    }
+  },
+  {
+    "name": "Mathys Tel",
+    "age": 20,
+    "position": "ST",
+    "club": "Bayern Munich",
+    "league": "Bundesliga",
+    "country": "France",
+    "strengths": ["Movement inside box", "Finishing with both feet", "Pressing"],
+    "weaknesses": ["Link-up passing"],
+    "stats": {
+      "goals": 6,
+      "assists": 2,
+      "xG": 4.8,
+      "xA": 1.5,
+      "progressiveCarries": 34,
+      "duelsWonPct": 49,
+      "minutes": 700
+    }
+  }
+]
